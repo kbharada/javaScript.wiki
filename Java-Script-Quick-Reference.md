@@ -8,4 +8,10 @@
 * Primitives -
    *  string
    *  number
+   *  Boolean
+   *  Null
+* Complex -
+   *  Functions
+   *  Objects
+   *  Array
  
