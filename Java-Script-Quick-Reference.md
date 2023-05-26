@@ -20,4 +20,4 @@
 There are 3 main types of variable declaration method
    * `let`   : The assigned values can be changed.
    * `const` : The assigned values cannot be chnaged.
-   * `var`   : The assigned values can be chnaged. _<Not a good practice to use this>_
+   * `var`   : The assigned values can be chnaged. *Not a good practice to use this*
